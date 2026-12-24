@@ -1,61 +1,645 @@
 {
-  "generatedAt": "2026-12-24T09:28:00.410Z",
+  "generatedAt": "2026-12-24T16:43:56.233Z",
   "topics": [
     {
       "keyword": "Polymarket",
-      "last24h": 0,
-      "baseline7d": 1,
-      "spikeScore": 0,
-      "items": []
+      "last24h": 12,
+      "baseline7d": 7,
+      "spikeScore": 1.7142857142857142,
+      "items": [
+        {
+          "title": "Texans vs. Eagles picks, odds, TNF prediction: Use Polymarket promo code CBSSPORTS to claim up to $70 bonus - CBS Sports",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSTM4ZUFmSUU3OHFLanJzbVhmTERDX3liYnhvX1NPNHZ5ZFFnMXZKSHEwTjg5N2lEYXNDTGl1UGVLTFpqR3ZET3A0Zk1GMG00S0xmVnYyTy1FUlpSc3RWVUdqRHh1MFJXa0tPUXc0Q1pkSUU2cV82Z2NDdmFOZDV1VTFZdlpzWjRHOVBlUkNTNVRxYWdUenJUMUdsN09jekpfVHZEeGplZ0dVWktUcUY0aEtRR2x6MGQ4U1oyNEZaY2dELWgwdXA2aVBYNTJia1o2dUZuSl9tYUNkeUt6U2c?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 15:43:59 GMT"
+        },
+        {
+          "title": "Polymarket Bans Candidate Who Bet on Own Race - Newser",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUpReEVrNzR5ZnhGZEN6UEc1LS1mODIxZktJdVBGYzlZdjNHUG5oMEtGNFRSTUZUWlA0RXJpRjBCbzNiQ29tN3ZLTU8tVTBZbzhiUjJGUEVsZkwyejFBUDRwdTlSSzM5QWhtbm5fVlk5R3U2NlY4UmljLVN0UE1ZaXYwZ3ZCSC04VWVtR2Zqbw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 23 Dec 2026 02:55:00 GMT"
+        },
+        {
+          "title": "Polymarket Sign-Up Bonus Code SBWIRE | Get $70 for NFL, College Bowls, Politics - The Clarion-Ledger",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ2U4MjJsOTNER0ZIdUxPZW0wbWRORU5SN2ZBOXcydm5fcVByNFZPdThDQndoa1ExT2hBT2VjSy1Icm1OXzdOSG5vSVJvZWlFNXU5cy1PRks2UUhHSHVvcXJLc0duX2dKaFFJcUFSZWhPN1BNS0dtaTdCN2RWMHd3U1NFcXc2T2NSS1JzSjlXZ3RSLTNoY3FPYzhOOVBTZEpwSWpuc3dCYko?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 15:13:00 GMT"
+        },
+        {
+          "title": "NFL predictions prices on Polymarket for Texans vs. Eagles Christmas Eve TNF - AL.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNHJudnFSVlpCb0dOVjJWSnFnSzVZUGlMRTRJSXU3T1F6RUZKTnZEdHJneElnRmk2c1Q3VUVzRWJSTmxENmtBQ1lQSTllcUw3U25hZm1jZHg0SjM5cDlxckU5TGY1S2JrcTJyd3dyc1MyLWF4bTdWeXBVTk9sbm8zVDZwNkJKOWxrVVVySFFSX1hiSlIyUmYwLUc5UVIydloyeEJ1VWEwaURtSS1WclNMNzJCNDVhdw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 15:00:00 GMT"
+        },
+        {
+          "title": "Polymarket Promo Code SIBONUS70: Deposit $10, Get $70 for Jake Paul vs. Cedric Doumbe - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3Ftc1pKa2ZGdmRIbUl6bTZkMm9KcVI0eFd0ZjhqTUd2S1JKeGxmcW1Ia2tORTZfejl4MVhJY01ZWWthWVpTYjE3b2x4M1I0MlBsSmRYWkFZTVliMTJzODhFRFFqTVVyT1lTOFlxb0ZKb2tEVzBmZlNrTnRBazNYbmhRcEl1X2RaREFENFR6TWw5bXVsY1NaS1RKdWtKekg2ZlY3LWFMMkcwMjV4dWZGaFFORXZhblRidnBTemVfQlBRUEloVUhOeU1nVGh0cU0?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 12:50:00 GMT"
+        },
+        {
+          "title": "New Polymarket Promo Code PENNLIVE70BONUS: Get $70 to trade Texans vs. Eagles and college bowl games - PennLive.com",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNE9abE9Db3Jyamh2ZTBMRjR3S2Rla25CcGNTVHhiUVRJaWJ4U0JJSEZtRkpIVTdmMUpXSm1ibEZFQU1rZnQ1Yk9BeFo5ZmJpbG84Qk15OG10VDh4Y1RjaFQzYjRfdHI0OHRnMF9GbldtYjY4T25qd1ZNTTVsdXA4VFpzV1U5V3FFU3NKYUNyM01FdllnWDhOZGNneDg4VHZUcFFqbTduMjBNYmFhOWU0RGx0aDZwLUV1Zy11NkVkWEZZbzRxbXRjd05DN0g0QU9MTHdFZzBuYlhRVUxDWXpERmt4SFBSbzFyZ1E?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 14:28:00 GMT"
+        },
+        {
+          "title": "A Bill to Ban Prediction Market Bets on Death and War Awaits Trump’s Signature - Gizmodo",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNG9tclRCZEdCQjA2MFRtaFdsZThpQWM5Sk1NcmtBcTZXSTJlQVp2Q0RvcldXS3NpbDNkUVQyTlEyS0NuS09yNlhZWUhUMVdmdFNyRkxqY3djc2FUS280bmxBbGlKX1N4SlpGVEVSSEt4eGgwbklsZGllb0pLczRnODROREpmUTBTZjZfSmM5T09MbFZXc1JSd0ZPeEt0Qnk3SnNYSjBEM2dpVTRo?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 22 Dec 2026 21:00:50 GMT"
+        },
+        {
+          "title": "The First Big Polymarket Insider Trading Trial of the Trump Era Ended With an Unexpected Twist - Slate",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVZhRm10YzFMYkJZdWllS2lEZVhZVkN0aU55dFJ1MXBsdHVUS0x3ZTNfSW96QUZ4cFhMVlljb2hudFZVWEREejYwWUdXb2Q4NUFSa0N3QmJ0SkxHTmxRcUJlbV9qM1ltN1N0dmFvZ1NXWUlrUnBQM19hMmxmUVR0bk96RGlWbVdoRE5TV1ZfSEdTbVlJdC1MS2hhYVRuVE5KM2FkTw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 21 Dec 2026 18:45:00 GMT"
+        },
+        {
+          "title": "Polymarket Invite Code SBWIRE | $70 Bonus for NFL Christmas Week &amp; College Bowls - Chiefs Wire",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0VCXzduU0FLbldYLTBBUmpDelUyVGVxQXpFdUJlVE9kX1pjbGRGQkxENE8yZEt4dUF1RnZ0ejRYdThVazdMVkhIV05LaDBiVldtX2Q1Z05JMmNTWm5obzAwdWhxWmxkQ1RGUEMyd003aklMMXhSYVV3UWFUTlZrSHJwMmR5TDR3TDVTb0JVa21TVUNhWURWMzRvNHZkOEJkY095S0UxMnpTZWpfMjNoYlp1MFhVaWpk?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 15:30:00 GMT"
+        },
+        {
+          "title": "Trump vs Congress: Polymarket Odds Shifting - Action Network",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcUllbjhOaEZyRHpSVmhOdTlaWHJqc1ZXcE1aRzBrWlAxZl9EbzFYMW45b2FLZlJzbHVtSktWVFI0UHBZaWVSQXpLRXYzRm5pNHRWQ2tNYmJ3NFU2RXhsVDVHMDdsb1U4dEFXdXNmT0xrX1N4UTM5WDdUQ3lUMHFUcXNIMlBYZw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 16:09:00 GMT"
+        },
+        {
+          "title": "Polymarket Invite Code TIMES | $70 Bonus for NFL, College Bowls, CFP (Dec. 24) - El Paso Times",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSmNHamNObVZheXh0dDE0aVBuWG9Ea09DQzh2cS1uaGRpSzVJaTZWQVk1UXhhWWFiRG9wcmFZOFdfWUNUQnJmNHdWc2hKMVZIcW1UNzN2VVoxYnlXNnczQWQ1a1ByaHlxR0h4OWY3TXlycmpoc09CY3dIM0JnOUFMV0U4ZF9fbUpfZUl0S1IxZVR2eFZzdlpoaTA1VXVDZmFVcXVfYmd4akFfaENvcDdrQTJ3?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 14:42:00 GMT"
+        },
+        {
+          "title": "Jake Paul vs. Cedric Doumbe picks, odds, prediction: Use Polymarket promo code CBSSPORTS for up to $70 bonus - CBS Sports",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSDVhNGttOEFpeTVKTlpneWhmZU5pcENOcnVVNEpXbENRanl1YkgyT3ROdjNBa0tWeHVmMXdfUjhnaUxpb3R5ZkJEZm41VUVIM2VCTW4wSUYycXZiYzB6QkJNaTZ4dS00Z19FbU82TUdoR0ltYnFpRVFBU21xUlFzZXdqa1JGVkJfS1BLVENEaGhSMW5SN1BBandZMklqYms3a3RPRFNhczBHRjRJbVdjUUtoMmxVSU9CMEpwOVRIVjlQdENMYUplaTVaWnRkT1FXM3NwUklGN0gtbnM?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 15:00:57 GMT"
+        }
+      ]
     },
     {
       "keyword": "Kalshi",
-      "last24h": 0,
-      "baseline7d": 1,
-      "spikeScore": 0,
-      "items": []
+      "last24h": 12,
+      "baseline7d": 7,
+      "spikeScore": 1.7142857142857142,
+      "items": [
+        {
+          "title": "Kalshi Touted Hedges That Business Owners Say They Never Made - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlpnY0k0M2dGdEh0Snl1dmdoQzhHYU5JVGN2akRLdUpaQ0tHMlNlejl5UW1mSnRzQm54MzItV2VyNUdlV0I3Z0VFS3NXUC1HeUJ2c1NydEo1c0JWTXNaMVphWlBRTXNHZERsbGJvMGlZRDZqUGUyU0NiaWxIVnQzV0ZYdU1ySnduVGdOUHNUZ2lCdHhvOHM1aGtEblpIS1pTY3pNbzFsa0V5VzV1bkw2VnNqM09OZi15YzJNckpaNTI?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 23 Dec 2026 11:00:36 GMT"
+        },
+        {
+          "title": "Latest MLB Lockout Update on Kalshi Paints Grim Picture for 2027 Season - Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQUtUYnduTVNVN000N3JjSjdiZnAwblgtVUxWRHZrblFOTDhwM3Z6cGljWEFLd0FJZF9aYzBrMk9tRzlXbVNNdUZZeWZkYmNjcjliaGVYTDJIUUhIdmIzMFZJZFNRbkwzOTZmYXcydEgwRDBpdXVCcWVwQjVnM3k1ekFNM0VFbklXcWdMbVdjTHdLRFNoOXNDUFB1U3QteEFJZy1OZlBWZnA5Vm92NEd2MGhWeEc1MFRxMXFyRFhqMA?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 21 Dec 2026 12:00:00 GMT"
+        },
+        {
+          "title": "Kalshi Promoted Small Businesses as Hedging Customers. Some Owners Tell a Different Story - Inc.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMFRwMTBSWlhXUHd6S1NqZ214UHQyZGV6enQ1ZnA1YlZuLUlZbHBHQzFLUWhIQlNIQjU4NTFnaEdwbDFKbjBaTXZ5YTNwXzJQN2JjY0s3dlE1Rm13aEp6TE5zY01OdHU1YmlvS2lJemZuT0RZYkdaMDRUYVA3Q25lMVpIVDVUMU1kY1J0ZW0zMUVxVkUzOUQwM2tsT1BJTEZKSDRHemFKa0I0bGROV2JGQWN6VE5JTENr?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 13:52:25 GMT"
+        },
+        {
+          "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Texans-Eagles, UNLV-San Diego State on Christmas Eve - CBS Sports",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQk5maFcxWjNDTVk5SUNseV9rZUZSZnhkVFlwTTI2R0lSR1lPd2dwMzJkOHdSMGZVbkVvUVl6OXViTU82SEV4aFB5ZXBKT1lQQ1ZFLVdsUDVVMEhOYTMwZmh6NU5sNXpiUkpXcTVLeEJxWlJnSXoySkJEZWFxVkhlYnhZeXp4S2gyY2stYWY2YjFqY0NpdERtUUlaU2gwc1lhMVc4d0NXbEpUbjlXZ2VUZDM3RnRyWFd4RF9sWXpUTWZRamRTNHE1ZnZVUWJpU1dFUkJfRTNSenE?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 15:13:20 GMT"
+        },
+        {
+          "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting - CoinDesk",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXVhXzZiUTBKakRSM1pWVXAxTVhXUXZQS0ZMUHBibVZqTi14bjhHX1hySmtiSmRaLXlIeGJ1Q0JMZmQzZGY5YUFvcGZNT3phMHhaVEk4Mzl3cFY1YWUzUnkySDd0MjBPNjhhd0d2UWZIQmVYelpUQ2JvZXlyalBBbDYyaXItQTVvNU51eVYzUDRXNV9JSGRuMzA4U0RXMXV1amFYQWRKTFRoTEJScmNJLUlzNTdKOW9RREd4Sk5YZkRMcHFJZk5J?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 22 Dec 2026 16:39:20 GMT"
+        },
+        {
+          "title": "Congress Passes Bill Banning Death and War Bets on Prediction Markets - CNET",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeFZmUzRaM1RCYnNOeU5MNktwREZDN0ZFUGNVb1RVYzktSlpyRjZXTFN2WVFZLWZ0VWpwUC1OanBYUnlfell5UjBRa3V2eWN5NWF1T3lmaW9yVVQ4WjFHbGFFX1UwU0xKTXlMRTF0elVCSHVsYkZoUW9qWnZ4SDNqMjVJWThrRmRwRy1NcWt5eWRPR3JKS0dZcHRCbmttRkJodlpVdDA3elA?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 15:45:36 GMT"
+        },
+        {
+          "title": "Kalshi Promo Code FOX55: Claim a $55 Bonus When Trading on Jake Paul vs. Cédric Doumbé - FOX Sports",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlJjNzFRUkxORzVnZ1VtSGx1ZVc4bjlnbmc5Qk5ER1lVY3FSVEYxS2dtc0RjZTJESV9UbWZDZndSenlhUjBfSlZ5ZnJ5QXl3d3FxSDcxUHA4WEpWMTlDZ0VDMnRxbnlXMlVoR1lnUldCeU81aTlrcEVSRDF1M0p2OTZqdU9SeEFYcnVwQ0ZTMm1XZ0piS1I5VkVYU1U4UC1LTkJ1aktrbWVDenpHdWlQTlAyVzRMcjhmcEROeVlvUmdqZ9IBwgFBVV95cUxPaWFZTzJVR2lTR0VyUzdJcHprNjkzdG5zU3dVX1RYaVloRTF6OEF3V0trd0RZVHlXWl9VUGl4OGpxbUlYSGJYQndUckUtWmJmRUpnWUpVVXJrNTFOLUNOVlRacDU4SFNtNzY1dFl5R2U4UTY5RF9QcHl4RW9JZzBXSjI2ZW1RM29ZdldWaUJmeVoyWnVWY0VpZUpZUFdJUGEtVUhuVnZzVTJqeW9NVGI1Y2Jjb0czd0V4aUNaZWNKWkxOUQ?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 09:30:45 GMT"
+        },
+        {
+          "title": "Kalshi Promo Code SBWIRE55 | $55 Bonus for NFL, College Bowls &amp; More - USA Today",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUZLN0tvTTdNSzFsazdUVXc0aEdBbG5oRjQyaFFKMmdPRnhpZFZGbW1MZmNjRDYzXzVCdkNZdmV1RGlpSmowUFBZOF9VNWw0WVU2N1dqUTFjVXdJemlvQ2g1Mk4ycl84ZDJDTHJyZThEeVd2YkFWSWMtNEJSR2J1X2RGREJ2ZWxhdlhDXzhmeU5hTTYta3RkRUlqT1lFekd1TnQtN01FLU82RHpJUWh3NUN3?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 15:16:00 GMT"
+        },
+        {
+          "title": "NBA Kalshi Promo Code “FUNDS” launches $55 Rockets-76ers bonus - Cleveland.com",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYTVDc1lNWkZheTVqQmRNb3FsNW8tZjVYWDJTUjUyZmViRXo2YzQ0MzN4VGNTaWlDaGpYYXVDemRUa0JHWXZZdkFuSGZLa1E5RVhNZExSOFpxUWhCbmNGR2pJRVRWMzlUZDNFMWRQSDZXN2NrVGpnaXBOSFJKVGVUVGd5MXdyc3NPMWhmck9nZWdkRWNET1daOXRfTklVZFdlMjFSVThFR3BhRkFDTm43M29PSmx6RmVz0gHMAUFVX3lxTE9rMGEya0xHa1N3X1BwODhSLVA1MjNLQmJjZy1fWVdma1lJMlEtZmd1XzJ1N0xPb2dtTDNYRFhnZVlWUUlscnBGaEtXQUJWUWVMelFWaW96M1VnbVRUeTBzdzBGd2NlN1d2NnFZUjRwZkQwdzdndWFBT0tsUUZHS1ZZeGxVU1dSUWc5dXpZanJEVzFuUk5LUEZ4WlFpS3pnU25WV3dhdkJFSmZvdlVKdTlGcnRCUVFCRXBYcFV5MWs5X2M3eGlnZjFMZzdHNA?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 00:45:00 GMT"
+        },
+        {
+          "title": "Thousands in bets pile up on Christmas snow - Axios",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pUC10bWdUdERMc3BTMVh2T2tXdEs4TTR5RzR3REw0RmxRb2pHejZVdmdQdlpjdzNVUmVoS0xEQUxua1N0ZXJoOTFIQWxnWE5iVm91b3VVWVVNeG55dzFFWEQ2eEdlc1g2clNNTVRxd3hHd3ZvOFBJcmNXc0VNQQ?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 21 Dec 2026 17:11:24 GMT"
+        },
+        {
+          "title": "Polymarket vs. Kalshi: Which Prediction Market Should You Use in 2026? - FOX Sports",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jOFlkSFNjSWV5cldBYTVGcEVINWg4cjFwNVVQWHNJSV9pOUs2VzRnZjdoaWxRYUVnd0hjX2pBNWp1dUd0SVBocEJ6M2Uwa2haVkFjc2t6RUo4UGdTX3E5UFI2Tkk3Rk4tdnFoSlhNX1U5blMx0gF0QVVfeXFMUHZsc1pKd3FxZlRGZ3VaQjJnR0dsU1UwT0M4MDRBcWR3bTBJQnpzdXhNZ0prRTQ0NEdzUXNFTWJRZDdtOVliMldrOWRQMHFzMUxObEdJU3VQcklTTzZZeEZxejh5T2FnbHctY3liMmFRU2tVaDY?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 23 Dec 2026 01:08:00 GMT"
+        },
+        {
+          "title": "Kalshi Promo Code SBWIRE55 | $55 Bonus for NFL, College Bowl Games &amp; More - Golfweek",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWXBXNWhoV0dvb1ZiODVQaE43S2xfbTFIUnJQZzVNaHJ4a1NnQlNhdkhEMDh0ZXJiZmZZZlVBaGc2S28tYjBpLVhMUk1MZ2xwaHYzMnJDQ1YwZVRtZHFCaHZmUVJKU1Z6RmlPQ3VpU19KLU1ZRjl2THVGZ2xzd19VNWIwaVdQTzljOWdJbWN2cDNvUXJYUWE0VzNhb09seGctWWNXU2lWSnpLSks0SlNseVFYU1FMc19U?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 15:20:00 GMT"
+        }
+      ]
     },
     {
       "keyword": "Opinion prediction market",
-      "last24h": 0,
-      "baseline7d": 1,
-      "spikeScore": 0,
-      "items": []
+      "last24h": 12,
+      "baseline7d": 7,
+      "spikeScore": 1.7142857142857142,
+      "items": [
+        {
+          "title": "Opinion | The CFTC Chairman Defends Its Prediction Market Rule - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFlIcVR0UTRyQXpFRFJPdkdERzU1eG01eWptaVpvWjg4SUZZS20ydElLM1MxUTNNWUJ3SmpfMjJrMmg2NFJ0S2lxV25YcGJMLVkzYkNLTjF5ODNPMW1sRndnLUxKOEpYYTJLQ3FTQ00zTUlmRzBGWmJPMllWZXl5UU9DQWlUZGZYVUVhNWwwX0xOUW8?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Sun, 20 Dec 2026 18:19:00 GMT"
+        },
+        {
+          "title": "OPINION | PHILIP MARTIN: Why Kalshi’s sports prediction markets should be regulated like gambling - The Arkansas Democrat-Gazette",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR1VSZmRIU3phZm4zRkdUNEV5bnBsdy0xUElRc1ZXcURybUFyX05qNUVtdGFuZUhzMm5meTNhcFFXd25ZMXJxSmNQUjdjSjBZNEVORDEwald0X25SRXVGdHNxV0VWVUpScjhtSE9nX3lISkI5cTZuYTM2dnFjNm1pTUhGc2VETGQ1VUJyOXlZaHN6dUFiNEMzWXZKNms?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Sun, 20 Dec 2026 07:59:00 GMT"
+        },
+        {
+          "title": "Congress bans prediction market bets on deaths and wars — thanks to these Utah lawmakers - Deseret News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONTBTMThLcDM2dE5RejZqaTJpbXRJRUlIQWFUTXFmbkdDUjVEdFVaUnhzN1ZZeHNjUE8zaUw4TklibS1sa09iQ3MwVG9YS2wzc0JjT1A3NVZFa2J4Z2tsc19sNkhOQ3N2Y3lrMHdfSXNfQmtsamRaTVZ1SlZXTDVMSWNlVGpIOGIxQmI0N3FOWHNjdXpGN3JlM2VDNk82YVl6aWM0UWgtT1dsZw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 21 Dec 2026 22:22:48 GMT"
+        },
+        {
+          "title": "Opinion: Prediction markets aren’t casinos. Illinois shouldn’t treat them like they are. - Crain's Chicago Business",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObTVncDBHQ1JuUlVRcXFYWE91em1GSVR0MkVoUGMzLXFLdHdoMWhyclVnZmZsbkJOZDdNNWNTbEZ1Sy1ZbXRDVXRVZldlR1I5QWdlMGdVRnMtQ2Jhc05EdzAxU2RIZ3dzWlhocHJIRzVLSU1ra0xRUVAyRmNBUWpnODRHUVhqQUdHaUM4VUU4a1g3TWxKdlM5VHFieHQ?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 09 Dec 2026 20:56:30 GMT"
+        },
+        {
+          "title": "Kalshi Asks Supreme Court to Delay Review of Prediction Markets Case - The Information",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1JCRFZMeTR3WDhEUi0yUWVWRXVvM01XbHMzSEFIX2c5UFY0RTJEejAwbllhM1VNWTlzTlViRGVrX2RCNWRoRGNpTWd5Y2VQV2pFWF9zb2lXeWQ0T2ZsT1Q3S0NfR0RyMVo4UHhmS3FGT2dSUUM0WVpyMWdNUkVVQzhhdWJwSzgtbDlIZFZDckhfX0lIMnlxR2ZjU05aeDRMVDdxcVVR?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Tribal Nations Urge U.S. Supreme Court to Review Prediction Market Sports Betting Cases - Native News Online",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNk8xX1ROSUdIdzBVU0RfS2liaDVNZlZEVzl5ZmdaYmFtWWZkeGk2eXNqVFUzUHgxLUhqa0lhX0F1OUJSOWFHSjU2bWJZajJQcEFrSHllOWE2MW9fdVdzaTlCakt3UW1JTE1jQndTMFBRWi1DdDdNeHM2bXlFTlF3VXdRMk5tYWxLWlc2VGRMZE9wT2JvaWVJTWlOb01DaHNhd01NWUkyRlpVbEN2RDRpVk5KaklKZGxld0F2RElySENIRkdRSkJv?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Kalshi Opposes SCOTUS Review of Prediction Markets, for Now - Front Office Sports",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3ByTUNRdXgtTmttMFotdUVoeXllMm1zUlprWV9ib05tLVZhLXJBU0RnN1FtZmxSbEZxdldrdENXbkE2cXNPNkRSTk04aDBaaXZVcUdzN2ExOUFnOEtQT3FBSWgzYTZibjF2d0NRemRnb05IVmNNN1MwVmVMYTl1RGV3WW0tbkZkY2lxVTAzZnE2U3pwNklqeDBwOWxtbVVWUXdnTU02cw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Opinion | The Legal Fight Over Prediction Markets - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR2prb2xpUjRsZlYtVU9TWXBVTnpzX2VxNlJwN1dQQWxXc2tCbUV6ems0X3c1Mk01Z1RqblFVMDhSWS1WZnZhY1hvMVJUUUs4RUhTcHZkeHVwdDJKQ1FyaHZodVBOTTNKd0JSeE95T3ZEOFFtTHEzMTgyM2EteU9JYTRlc21PZEE?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 16 Dec 2026 22:42:00 GMT"
+        },
+        {
+          "title": "CFTC finalizes framework for prediction market contracts - American Banker",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNek5nOVRscWJFbjlfcVRCYWJUUGp4Y2RLdWpGQ1ZDaW1BLWdmOVlJSDBqOC12RTdWNV9nc0h2ZVd0NF9Ud1BaV3F2QXlJcFFuRWRaRmxRYWxycTFsYVFKOVF6N3I2OEtWdDRUY2FjeWNyaV9DT0NKalktOUZyTVVQX19MMzlyc2ItTmVjTzhmTG9adEFvWXhV?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 07 Dec 2026 19:23:08 GMT"
+        },
+        {
+          "title": "Lakers Bet on Prediction Markets: Why the Kalshi Deal Is Already Dividing Opinion - Lakers Nation",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeGhFNmVpanNsYlU0V0pJa2d6MjN0WjhIVk5EbXlHdHNVT1pwcFE4Nk44MG1GazB3WXQtRTAteVU4SE1WeXBFbXJyY3hwYUVqeGpDOFRJSWh4TFhWZXVFalp0bWNFc0dfdmRoOTdmUS1VX3M3MUNsR2UtY0tGY1VnZVZEZFA2WnV6cXJXdXVPTHVnUEFLaG1vMmRfSnU1b1NLN2NKd2RySWZnZw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 15 Dec 2026 08:05:32 GMT"
+        },
+        {
+          "title": "The prediction market misdirection - Washington Times",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNXzNWVHhzZFRBc3QtNTBBUjlMRDRVbVBRbEJPNnFCbVNta2doZzV3Y29lWnQ5Z1FIWjUzcVVWQUF1MVUxQXZMVWt5X2dmLXljTXVRcWR6RWM5QmZOTHI1TlFGQk5hZlVLRGNuQlZWMl84bF90aG5faWJmM3NqcjZEVlVJRzZNZw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "OPINION: Rolling the dice on prediction markets: North Carolina’s warning for Indiana - CDC Gaming",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORTFrX1dCTW9YUndUZ0dwZndjSnM5Y2dRVHh4RV9mS1ZpaDFnS0otTGdGU0JESTlDeUxMTUl6Y01hUnR0dmJMdWxFclphQ19zOXRkTHhZYzFYcEdFaXBRUDhmX2tWTmwyRGh2Z3owSm1IcDY3YllNZUxyRTJHY1k5UnFHcURqelVQZVNQNHIzREFKeklCVTFKdUJueG9XN1V6Zkw5ZVlCZ0xscXozVnFQeA?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT"
+        }
+      ]
     },
     {
       "keyword": "Myriad prediction market",
-      "last24h": 0,
-      "baseline7d": 1,
-      "spikeScore": 0,
-      "items": []
+      "last24h": 12,
+      "baseline7d": 7,
+      "spikeScore": 1.7142857142857142,
+      "items": [
+        {
+          "title": "Prediction Market Myriad Closes ‘Milestone’ Seed Round Investment - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM09BU0dvY09jLVJDc3l4eG40UnFyMEp1d01TR0hReHRmaFdoZ2M3SHFHNmZwM0tCd2tuQ0FpTWlXMWVCQmtON2thZkpEOTVUUmR1ZkVoSWpHZ2hrM3JoODRkc2lfb0ZSOE0xSUtzSmtDejlyUnFKNk14bG5DdmJOVDdEWGxoNG5IZndLbHBYNWhJQ2dleXRGT0k4YjRqdFVOdkxTMnVRZnRmZw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 19 Mar 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Myriad Voids 10 Prediction Markets After Admin-Wallet Compromise - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlNGbkYzYjNrOHB3bENWaGZJZ3VpUFpWWGwtRVc3Zk9zcloyRG5fNnBOdzgxOGtxVkNtb0tldWozWmIxdUkzdXFScW9JZV8yWTB3Q2FfTHNZZEFxR0YyRlROdzk0blBWenhYeW55TzFDLUVhMHRONVJ1cFRVZFJCVjlNVFZLajJjazJ3VFN0dE4zcTE2cGM2dm96SVh0dw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 27 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Myriad Taps Chainlink to Power FIFA World Cup Prediction Markets - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQk5iMUNOY2F4R3FjTWNuWlYySk0xYXVnR0hTcjA1U19vNTV6M1ZILS1pby14RmQzWFhFbW5KakFlOEZDZEl3REtqdGwwVy1QUHdqUTZ0MmljTGJWZUxkVFVYUE9wajZhTUtwRHltak84NUhVXzNKalpBZThKNlhPR0hxd2Y0ZVV3VEEwNkNKMkR0ME1nX3EzNkxmeWxqZw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 10 Jun 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Myriad Taps Chainlink to Power FIFA World Cup Prediction Markets - Decrypt",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa1lEbFlQaVFmUl9ELUdJRzZVVEdrT0xQVzVrYkhoOHNjY0lVSE9MLUphSmdGU1FjV2xKVHZua29WRF9GaFRxZG5sVkhWNlZtcC1zNlE0YW01Q3NLUDdEMlJ1ckVMOXBHX1NhVG5hVXZoVTJObUh2NnJMVV9BRktNZ29NTjlXU0l0T185T0htUlh0YTZl?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 10 Jun 2026 07:00:00 GMT"
+        },
+        {
+          "title": "$BNB Holds Steady at $742: The Story Behind the 10 Prediction Markets Voided After Myriad Was Hacked - Binance",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4dXk1R2k1X0lCZkNPRnlHanVRajEtVHVxSkRzQnQ4bC1zcTRHb3cxT2lCbTYyaEdjSng0YUZQbmJYMWwyamJMV3k2RXhZQXFVUURBRi1PLVo3MGRSQi1TMjR2R2M?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 27 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Bitcoin Slides to $77,000, but Prediction Market Gives 78% Odds of Reaching $84,000 First - bloomingbit",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qQm5vR2JmUlhhNzdnS0Z5a3BlZml0TDRoeFY3NWw5TWF4bE1TNzdsRkZrSlpMSE9kWXhEajRIclBCTUFnRmVOeXZOb3FWVmdMTGdwWg?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Fri, 28 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Polymarket, Kalshi, Myriad Converge on 74%-75% Odds of September Fed Hold - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TV0FIQzNlRFNsSy10ZHBNX25lSkdYbktSZmV2bjQtcl95VjZLV1ZtdmhFRUdLWXhGSmctUUtidnRQYVNad2Y3SFVNSndyelY5MnZWZGNVQ2xzaHJpU2o2QUlfM2lzbkhRZWJRelJ2cThzOTBKc1E?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 18 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "title": "What Are Prediction Markets? How Polymarket, Kalshi and Myriad Work - Decrypt",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYXNuaG1rUW84M0ZycEFrOVRKWC1Lc05Ic2Q2OVNZbDVURTRJZG5JM3E5VE9OSVpRY3dpOE1PVWF2UFg2Q19ZdjlhVEd4VElyUy0zS0Z0MGMxNW1aOVBlRWVWY3BueG9LYW9GTTdCeUdheUFyT3dycGFwbXNaNFJzZjJZLW9XTUh1azJXeWlNVFlwTEZaRHpqTi0taw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 11 Feb 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Myriad Adopts Chainlink as Official Oracle Platform to Power New Crypto Prediction Markets - Decrypt",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaXpjVWRYb3VQeDJ3REo4NEdnTFdOM28waHVTc2N4YzlXU3F3OVRWY1JyRjdEemRjRTBnOUxWLWV6TFBXWVUwd3ZRaWVMSEctTXlYd2lBTENCMWI2OHlUR3dWdEYyTGdXX3RxSG5fNi1iQmZ5bk9BTTVpZDE2Z2hnZnVrenZlSXBORmpqak1CSWdoZGs3VjNGSXRPb0RxSmVLSUp0YWM5QnVXTFJVekliaDhBZ1hiR0E?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 13 May 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Myriad Moves: Bitcoin Is Falling—Will It Dump to $69K or Rebound to $100K? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMGhtemJ4RUtiOHFjdmQ5N3Y0Wi14NzdGMWh1TnNad0hMMEt5RERDeWo2a3A5WXQ4aGt2VV8tY29qXzVWZ0VILWNicTFxMDJBMHVxdVZ1M29ZajNtN3d1bTAyTjRNa1d4dWZ2NTdXQ3h5c0d1bnZicWIxTVZDNkVnTlEzQmdfdw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 29 Jan 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Prediction Market Myriad Launches $100K World Cup Competition - Decrypt",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORk1vZFd2Q0VmWjFTdjlPUnJaWElMRTBENDlEc2JfYlNaR2VPRnU5VFZFSk5zM0tDZjdXVzRRa2JEOVR1RG1YNkJEdGRFbWdRVDZkaXAyOW9jaXpTUEJ4SDB5bmRLTGp1REtvc2JPQWhSV2xJWmtyMnBYQXJSYnNUdWlKYThEZzJHM2FsTzJhWQ?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 28 May 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Bitcoin Is Pumping But Prediction Market Traders Aren't Convinced - Decrypt",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53UDZuLTRHekxVaHkwTmc5ckw5WG50eWxFaV82Z1BlaVI5dDVSX3NWa0czU0tweFQxbUU4T1pSY2ZfZXhtel9uNlBXcjNfRV9yN3lxYUIycFB4dlVzX21GM3dtS0tKRXdST3dPZ3lqVWp6R1NoYkhv?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 20 Aug 2026 07:00:00 GMT"
+        }
+      ]
     },
     {
       "keyword": "Predict.fun prediction market",
-      "last24h": 0,
-      "baseline7d": 1,
-      "spikeScore": 0,
-      "items": []
+      "last24h": 12,
+      "baseline7d": 7,
+      "spikeScore": 1.7142857142857142,
+      "items": [
+        {
+          "title": "Best Prediction Market Apps &amp; Sites In USA Ranked December 2026 - Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ2RtT010Q1R2QU9LYmQyVjVXTy1TVWJtRDl2UzNSeFFab2VCQlBUZTZXdmxqc01QeWxRMDVobHo3MS1fTEctaU42SFpMTFpENlljN0tGaWU2WFRlVlpHel9ZNmVsNDRNLVBaeUJDaHVlQy1RSGxrSTF5WUhGN1VYc3MzNA?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 15:18:53 GMT"
+        },
+        {
+          "title": "Predict.fun Price Today | PREDICT to USD Live Chart - CoinGlass",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMYWd0cXNaWW03bldVX0ZCbmJKdy1xbG1SODJGLVdnSjZnVW1lYWZZSkplaEZBRHVGS2RTb2FBSWhGRGc5dmFZNlZUUTFxejRNYzYyVFlLYw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 22 Dec 2026 13:53:00 GMT"
+        },
+        {
+          "title": "Predict.fun Price (PREDICT/USD) Today | Live Price, Market Cap &amp; Chart - Binance",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9BVjBSOHFkX2ZHX0ZFTFNtdW4zZmhsT3lDYWVoQkwtcm41NjU3RUV2VnM3cEhaNEt4ZVBLejdvUHpMRUFFeU1ENHNfME52VjhzQVdzMFcxdw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 23 Dec 2026 10:10:00 GMT"
+        },
+        {
+          "title": "Predict.fun price today, PREDICT to USD chart, marketcap and volume - CryptoSlate",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xUnM3UDZBazVDVnpDZUVhZXp4bk0zTjVDUXBuUW1NcklDUW1BSFFGLUViaXZkQXhUOTV0UE5uWjlhdjh5SldmZ2w2MFBIQzZxRTVRbg?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Sun, 20 Dec 2026 09:07:57 GMT"
+        },
+        {
+          "title": "Polymarket Odds Today: Predict.fun FDV, TIME POY And TNF - RG.org",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeldzZ2RIVUNvR1BraXlucFdCUmd1VVlKQ0lJd1Q2UkpVUlhyTWUyZDJ2cGgtT3BrMW84NllPeFhPTlVVYWRhc1hqWGx4S1JZNWRHQlMzeWp5cmdyREJmOEtpamZKbl9UajdLRVVpdm9VUUhkbzBLRExXd3EwanhUV1R4UzNwSnFuemNFQUlneFJKMnRiWF9MYkFkYTk5dFVOSU42eUN0T1hTeGZCbWhGT0IyNUZLM0wwUjBBdGJ0YlozbDdPYWoyUA?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Hackers Drain $400,000 From Binance-Linked Prediction Market - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOVd4LXBPcTluUmtSdHJYT0xIZ0lnVHo5VVNvM29NWVdOMC1XN3RpMTdVckNWOGJ4Ym5SZGJJMEhBTUtXdk14cFlxcl9vbmJ5czZPUDRJaUZMV2tGbGI1QjJUbjlVY1B1M29kU1dJWmY3M0VCNzRIR0pzT0hVREpzNnhQdUZKazVZRXF1TTVzX2V0R1F1YWoxTGN3?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 27 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Predict.fun Review: BNB Chain’s On-Chain Prediction Market Explained - NEXTPredict",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zM3JsaFZ0MzN3dnMzV2ttZl9LQm5uZ0x5MGVtZF9qWm5pbEpsR1lNYTQzOVZ5S3g0M0NBRE83OWlfZ1g5RVd0LWc2R2E3Q01aLU5HN0tuREU?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Fri, 30 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Competition Intensifies in Prediction Markets as Predict.fun (PREDICT) Prepares for V2 - Kriptofoni",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UeWh5M3lFT2gzRERzN1diMFluN21FSS1QWUtIaGlDb3JrRzhIdUExUkR2WURXUWRjbVJEV2FXNkJFelZONkxIdnRPWnY1TXJCSlBwU2tZbUlPU0ZYZ0poakFFYmFJMl9zSGNQVEZMOGxhWVE0OGFwSTRULVFtdw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 17 Dec 2026 16:11:00 GMT"
+        },
+        {
+          "title": "Predict.fun to pay users 110,000 USDT after stale data settles markets - Cryptopolitan",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xOEw1Y0paOFAySHMzN2lhYkVLTEh5bUxJVUEyR01TZndqd2lEVmp1OGhDREJFYnp0OUpwS1BYNno0MnVuVEFlZ1M2d2VIc2NRMDU4OFdYUkVrTWliVjJzZ2RNdFdMUkNZTWl3cy0wUVJWUGxfTXRrUW16aw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Predict.fun to Hold Dec. 11 TGE, Start Season 1 Airdrop - bloomingbit",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91LV92Qk13ZTBpTkFjdUpuSU1HVVE5Q1RBVEtEMGc1STI3LUtONEpjc21RS1ZQeWpBb2JfT0VhZGt3aGVhYnJ3VEZ4NnFfUTNCWTZTeg?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Predict.fun to compensate users with 110,000 USDT after stale-price settlements - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOHhMUlowSjE5bHI1OGthM1Z5LTVXd0pSbmp5LVNFSFFEb3BfVnAydzFxcGstSGRGY1NKcUFjNVZfb2dUZnlGeHVjZXZLRFpEM2VKbnRScGwtNFg3Ym50ZllPN1RWQkNRTkdhY0duZmRta0ZLaC1BZVZHRmdLYXZHWXFQQ0NBTm5TZ2h1dnUteDB5WkU0MzZrVTA2TU9JdHh2WGZqUGdoU0E?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Predict.fun Lists Market on Matthew Prince Leaving Cloudflare CEO Role - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORHllWmgxalZpRHJmSGZuenczY1E5alhReXFmLUluNzFINEJmWHN4WHIyWVRuS25rNVZtaUtRS0RJZ1FsSmVwWHc3ZktnWkFBVFh1OXAtNGlsRTVfWGZodDJoeTUyNVE0aWdzQXMwdnQ3ZmRRUS00R2I1T2p2MkItWm5fSTZ1VktmSWM4N2k5a2xqRVZxOGZCalRnWFZyVlIzbzFHVWhCamFlbmQ4VkVxaEY2aDRzOHFpRG0yVXRZR01EekttOUFuTy1DOFAyUQ?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT"
+        }
+      ]
     },
     {
       "keyword": "ForecastEx IBKR forecastex",
-      "last24h": 0,
-      "baseline7d": 1,
-      "spikeScore": 0,
-      "items": []
+      "last24h": 12,
+      "baseline7d": 7,
+      "spikeScore": 1.7142857142857142,
+      "items": [
+        {
+          "title": "Aries Launches Prediction Markets Through ForecastEx - Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcFZXbjIzcEtyQy1LYzJUbG5VZUtGWnNvcURrM1pDemwxZERYNTk0U0dXeVdDalBtZXpVRnA4WVBRYV9nRU0yaldGRlQyWFlXeUt3MEVZR2lJWkg4TFhPZTNPazR1aHFSSG9SUUltN18tcGdmRWxKdU5VVHBWYTZEYWdPNW5vWDdmODZid2ZwZ1ZrWlhPNnBUOEZ4QnR5amdhZWhVSEVXZ2M5OUVUcmtJTU5rbw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Fri, 30 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Reask to provide settlement data for Interactive Brokers’ ForecastEx live hurricane contracts - Artemis.bm",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOenlQZmkyTDdLbGZKR0QyWkFBVlc0VzVkcWxxN3plM2JJcGViSGFVUklHdFpJM1hZaUsxc0FBSnBiUVltN21XRkhoNDRQT2xFclJqV1VlUElrSnVZWXdHc2xxNW5wVFFxdXZCd2NQbmcwWEh6bklFY3VMbzkxcGM2RlFOcUpzY0NBbl9CdWVubGo3eVdjWjRPNTNVXzJCMjN2MkRIZjRHRy0ydmo2ODVqQjdhUXVXRE1NTkhWdzBn?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 08 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "ForecastEx Promo Code: How To Use &amp; Signup On The Platform - Legal Sports Report",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcjZBdGpYMElTS2htbzNXSnhST1lNcWVwM3BneUl1ZWM1dWZOVU9ZbmluRnhTeW1QYVlvai10SGZmOVJ3ZWM5VEJWUGRDVVpuWUJ4QkVjelhUdjJINk1pN0FneU92VHVUejBVZk9MMkkzMlI3cWlXWjhSX2ZFRHp1RTRia1hWX2lydnc?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "ForecastEx Promo Code &amp; Review December 2026: Incentive Coupon, Fees and Brokers - GamingToday",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5DYVZoRjl4VXBkbTgyTllhSXUwUHNPa2RyeWg0ajYwTXZ6Q1Fua1hlaHZERU1ieHZ3a1BKdXFaLUQ0S0dqaEo2X3drS196Y2FKSnkwdmt2THlxaVdSZ1NyWEU1YkRFZjVRNHc?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "ForecastEx Review: Fees, Markets, and How It Works - NEXTPredict",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9adnlMdlFnY084X0lvTkNXN3VvRzBjUnQ4N1hNd0pvelVGZ1lETGJyaGcyalRLaVBJeFNaNl81LXJEQ3ptanpwNG4yTWRfRWFPUVh6bXVpRQ?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 18 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Interactive Brokers Expands Prediction Markets Push: What Does it Mean? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUENTMEVlbGhWOExVNTl3cGxQUnVsSlAxZ0ZiazVLd2tNWk1DcllGUzZnY0kxTVU1Vi1TRkh5RE0tNUFUYjZjVTVCNWFYQThCR2RsSGVSWFNtTm51VzhKWUNabkZ6eGd3WGVFZmhEV3owY2FES0xwLTVXQkJ0amJMQmhFY1lmV05kbktiTUFHbmxvd3lwUFFGazJlRjIxMlJJUVFsb1ZGZ0t6Z0hpNk5wd2Nn?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 18 May 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Interactive Brokers tests location-specific hurricane contracts on ForecastEx - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13TTE0MnBwemRESWx1RmRmN3E4eWVZQWhtV3c2VEVJOS13TWVNbFVwWVVDem1COVRPVnJ0QlVmLTFXNjE0Q3NhQnZHVGRONk1reGd2ODN2RnlULTh2SURIZVlOX3B4Rm1zeU9ZeDdEQWtjaHlKQ0RSY3Rwby1xdw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 19 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Interactive Brokers Prediction Markets Promo: $10 Bonus December 2026 - Legal Sports Report",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNEljZzJqOXRDTmRRMmxlS1NKQXhSWmh0amdnUlBZVVd2dVE1bmJQUDhmT3l6YmRuMTJOV2ZfcmFOZTBQQjlvTzRsRXlCTFNvMS1ySWJJNjBrQ215ZmdXWmtVMnZUR0RzNEZwaEFhWERrOWlrZjNQeEZ2MHRtZVd4RW9FV2ZLVjhBY2FLSEhYd2d1Q0dZ?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 14 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Lumina launches standalone retail platform for ForecastEx prediction markets - NEXTPredict",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWV95ZmFOek9mNVczdEdKUUp2RVNEcERtRzhzeWdyemJraWVmUGZVeE51a0lpM2dXNFpyTFF1U1BKWHA4QUR4THRYbkgtRUhrQUVtdVJibGhyZUx0NmVLV2RKRUpwQVh2S1N5cjZYTE05T2ZXLXU4Qi16MEFKZkxQSUkxS2NWNXI3UVE4VVFFY19jcy1iTDBPQUY5Q3NhZw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 19 Oct 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Interactive Brokers Sees 2026 Elections Boosting Prediction Markets - Casino.org",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblBKX0tON0o2S0daWk1wZGlYcnJHQ1l5aHdtSFk0Ny1sWEVYRW9NT3lCRWlVTTZBdU1xY3JYN0lrX25idEhkNGIzUjhsc0tjd2hHd1dCNDNrU3BQWTBfbjZtYmJHRnBZa2czMkFraG4tTWo4eTh2QjdQbFVHb1lDLVNrT3lzalduVG1aMnBuejhHZ3lqTnR3cHZ6X08?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 14 Jan 2026 08:00:00 GMT"
+        },
+        {
+          "title": "A stealth prediction markets startup has deep ties to Interactive Brokers' billionaire chairman Thomas Peterffy - Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQckxiZFNDcloybUQyT0l3MmNtanJrXzlWcEZLc3lMektIX0tYX3FhT2pvQ0NvTzR6enJlYnhoQndmME9iZXdISHl2N19QWUg1WDM5cmZieXhNTk0xeXJtVURpQlJPNkVRSjdrOTg1al95MEtBdlJrLXFQOVROQzRKQmVVdHprN0pUd1NHYXhrMHNWX2lsbThTU2xTc0llQXpkOElqb3h6MFM3NXhfMXdZT2dQZXp3RmJSQk1fNjVR?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 02 Feb 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Prediction markets hit $1.4 billion in midterms trading as forecasting credibility faces test - Yogonet",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZnNjMDRQU0NyNnU2b1FSY2hpRk9HeFdRcWlTQ0ZRaGtXbXRaMzBVeUNTWnJCMkhNbFZxZEVUWXQyWXVJbW8xbjU4dk9ObkdSNkxOenI0Z3JNVGROUHI2Tm03Yk1wbmZEM0pTeERLNXpGZGduX192UEhCLXRxQ3BON0hJLUR1OFIzMkxQaWQ4OGlJU3N0cndPampkdGktNnVYZ3BZMHBSRmY1STNULTlMODZla2pRVDM5eHNic21kdUN0WGwzalVzMEUyeC1nWHFJWVBJNGxTc3NGaWNRYVhMSEhpQzV6R0k?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 26 Oct 2026 07:00:00 GMT"
+        }
+      ]
     },
     {
       "keyword": "Overtime prediction market",
-      "last24h": 0,
-      "baseline7d": 1,
-      "spikeScore": 0,
-      "items": []
+      "last24h": 12,
+      "baseline7d": 7,
+      "spikeScore": 1.7142857142857142,
+      "items": [
+        {
+          "title": "Cleveland vs Washington: Overtime - Coinbase",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vOGZOUDdpS0RSVDBuZVIyVEVhME5vc09HcjZPT2t1X1NrM19xczNvR3R6aHNKLTVxTG1uT2MxYUdjUEpLRHloeS0zNVdlWTlpUUpEdTlFRmkwMS1icEY2N2JRV28yUEtrS3NpSzh3VGlqQQ?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 22 Dec 2026 17:07:18 GMT"
+        },
+        {
+          "title": "Army vs Virginia Tech: Overtime - Coinbase",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sYUN3VEg5YWgwbnpTTDhKUXNpc0tBTFlZd0Uyc0haT2xGQUR2dlJDNXc2c0stUVVob29UQ25rTEpLc3piRFM2T3FKYXYwdzJoQ0VGZTlVbTA1NDluWDFHZTFScUxYZDh1RU9OOV9rdlZFVWM0?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 22 Dec 2026 14:34:10 GMT"
+        },
+        {
+          "title": "Novig CEO on why sports prediction markets are 'more fair' than traditional sports betting - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcVhIS3gyT0txV0IwMGRuREVxZ1BtR0xpY1lINzVFcFVrYkw4YVVfMjNNdG1wSG1DdUM4bld2MmcxYnJCaml3MXhVdUtUMjVOeUFQZ1RBdTM0RzNJLXo5RnlMMklha0Rjc2hoUENGOV9lT1BoZXNjQkt5TEdoNlp2a1gzcFQtandtM0dJYS1tQzVwSl9LbkdSeHVGTnZyRV9zYjUwVWxleXVmT0JhQXE4Q19mZGdud1Qtd19oZ2pscXJlUUhlbjhjajc2cw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 20 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Bernstein's Ian Moore on why prediction markets are outpacing sports books - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeDJJSmlmaWRzWmpreXZYVUpKOWtpNkpRUEVKaFJTWHJUWTllNmp5RHV6cnVHZ3RpNjdhMmh4Z2dfTC1VRmo0RTNwN2J3N1hoYjdMQzE2MGhBeVRaWnJHU0NtaTI3UGI3Umdsc01ZSnV6UVlma0FzU0M2SjRCb0VxSW5nZmhZd3l3U2Y5aTdYR25LX1JYSHVLSEJ2aUdOOFJBc3JRWnd0LTN0dnlsbGZvRTRZbjVhS28?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 20 Jul 2026 07:00:00 GMT"
+        },
+        {
+          "title": "House passes bill barring lawmakers from buying new stocks &amp; prediction markets - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUJGQkdBVUVWZElpUGo1azh2RjNiSzZKRHNtRlJQcXZqNkZqUkRHY0g4N3VsejFiVkZEOU1jODYwVFZva1BpdkNDY2prTHFZRE52eXl0Q1pYWGp2Ul83a3FyMm5QMXpZVDhtQUZJMHZvQjRJT09OaFJOY09BcWpIUVNjS0hPSzJ4clhKWjhiUzlGbkdheldHME1fQTdQNUFDclRaOHh0UVI1Y2xzUWZoOHpvZldCQThqR2ItQQ?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 22 Jul 2026 07:00:00 GMT"
+        },
+        {
+          "title": "What are prediction markets? Super Bowl betting with Polymarket and Kalshi - FanSided",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQTJ0dUNGUmRUWWI4eG9YampPc3BEMjlKNXg2NTh0VE80WEhTN241azNCMC14cXgtOUI3VVlBYlZsZHNRQmtUQmRYRHd0dU1FM0VCQkk1TG4tZ3ZTemUyUFhyMjMyamllT0Nva1EzQnJQTmpUYkhqT1ZyY1dLbnRfVlpRZmN0a2dRQ2Y4dXRnNm40RGcweGFCdU1B?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Sun, 08 Feb 2026 08:00:00 GMT"
+        },
+        {
+          "title": "6 Best Decentralized Prediction Markets With No KYC in 2026 - Cryptonews",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbktxNy1DQVQ3dERZTDRKNUkxZVVVMEE0SG9rV1BzRC1ZRzhSOVF1M05BRS1GNm40UkpsUjhvM0t2YkhTU3lTeHRpSG85T2tWMUp2cFRqcGNiYXRPUVRDUkczd0NJd21XMzVySXFPSmMyd01RUE1ScFFkWk55QjZHYVF3?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Fri, 06 Mar 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Polymarket CEO says his prediction market is \"the most accurate thing we have as mankind right now.\" - CBS News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcG92bGZ1S3d4RGhuTnp4TlJpUXZ3cVJXWGtlYk5nb0tvM2haaEhXZGRmdE5HMmxBaUY0Q0dTMHhIS3hqMzN1VXBvSTE1MFdvaXY3anNhelBNT2dzRE50WXRGVXdrRWZkV2taQ181ZWdZTFdkaXl6REQ0ejJuaUstZHRXSlhCUXRXRWdZQk5wdw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Sun, 30 Nov 2025 08:00:00 GMT"
+        },
+        {
+          "title": "Nasdaq Private Markets CEO on Polymarket launching prediction markets for private companies - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdnBBb1dMcjJRU3ZSck5WNk5OY0FlN3drTmk4ZElKakxsdWZlY3J2VXNmMzNqRU5MR0gzUkFrVzQ4YTd5SlJFS0dBUzZPUGliUnY1WUtxaU9jSnJzTUhaUUxIdlNtN0lYU2tiQUZpUHZMU3ptVWNjSmNfSUVhblkyNGlZd0k4SnpFOERnWE5rNGpic3BDVnpoZHAxT0VLYkdEVUc5djIycDFDc1RiRF9nUXI5UzJIWkMzdC1LQ2ZURmJjSVdobUQ0bXY1aFVsU1k?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Fri, 22 May 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Why prediction markets are becoming more appealing than crypto for risk-taking investors - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQnVPdXNaamZObXZaZVotT1h3RERZY2ozUDJxN09hS2VtWHFSdHN0aDJFS1lIT2Y5Nkc0eFE4Q0c5TUJ5Z091c1VXOEtRTkJadHhqdGhSZHMxNko2ZUFDUVRvQTAxbjZsMHFHTFhYSFRxV1h3TGdRekw5VjZjckVfcDg5QWFSVEtvMk5FemtBMndjc2dQeGVBaWJMX1pRTDNFcEVBTkxYaUQ?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 09 Feb 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Super Bowl Fuels Kalshi Volume to Record $2.8B Week as Prediction Markets Hold Near $6.3B - DeFi Rate",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQjhwaXhWYXByNWx1X0VoTzdscTllVGlmMTBxQzctWHhSbWpqYWx6akMydDJlWU9yQW83TWNiQXlKRG5EUkkySk01RTNlOU90R0NfODBLVjBRNlpzRHJaODh0SFVnS1AyMUwtX3gxQnF1OEJJUjllOHBNMFh6NnFPTWRKbGdkSlBBQWFrc2NTbndJWWJPSFhHM3NxMTF5c0FWQ1AtbWpHNE4?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 09 Feb 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Hurricanes vs Penguins Prediction &amp; Odds for Dec. 29, 2026 - OG.com - OG Prediction Markets",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5COWZ1WmhCbWQtdTlBWmhKRnpOMnM3X0RoYjdiV05uUGN5c2MwQUphTkhoTUZDQWl5anFJMDllUXk5cWFNMTBmRmpLLUZfSmQ1bWs2TTdOZUUyNFZHTzdFTmx4SnRldjVzRGdfMk1IdFlkS29MNjZ3Vk1Ncw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 24 Dec 2026 08:27:09 GMT"
+        }
+      ]
     },
     {
       "keyword": "Trump Polymarket market",
-      "last24h": 0,
-      "baseline7d": 1,
-      "spikeScore": 0,
-      "items": []
+      "last24h": 12,
+      "baseline7d": 7,
+      "spikeScore": 1.7142857142857142,
+      "items": [
+        {
+          "title": "US passes bill to ban prediction market bets on death and war - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qTXMzODEyWFlTZk9yV1YtV0lTWmNuXzBCXzBYTEltLW8wZmFnUC05VWhZeGMweXdIeW9TdlY5bUtkZFgtQnlfQ2JsMnhOOWdxS2I5NkhNLW5TcTQ?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 22 Dec 2026 02:55:57 GMT"
+        },
+        {
+          "title": "A Bill to Ban Prediction Market Bets on Death and War Awaits Trump’s Signature - Gizmodo",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNG9tclRCZEdCQjA2MFRtaFdsZThpQWM5Sk1NcmtBcTZXSTJlQVp2Q0RvcldXS3NpbDNkUVQyTlEyS0NuS09yNlhZWUhUMVdmdFNyRkxqY3djc2FUS280bmxBbGlKX1N4SlpGVEVSSEt4eGgwbklsZGllb0pLczRnODROREpmUTBTZjZfSmM5T09MbFZXc1JSd0ZPeEt0Qnk3SnNYSjBEM2dpVTRo?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 22 Dec 2026 21:00:50 GMT"
+        },
+        {
+          "title": "24 states are suing the Trump administration over prediction markets like Kalshi, Polymarket. Here’s why - WMBF",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMGVEbmhILWdqS3Z2NWhQWUdYdGx5SXFDSDNHdDd6ajhyZW00cjZ6Y1pZYkxydWhhVmVEY1ZFWkQtZ1JFSG1oRE9ZR281b3dqVjhvQ2FBLUFSUzZuc0V6eFFNSURGblNpNEdLbUNOdVRHSTU1WUZWbjNZQ19DZE5IRld1NElGTTlmSEpIanFOYUV6d21mRm9zTFZjdUgycTlrZkVJSlpQWEhrWlBhRXRkbFdmVmdYSDRIRkdyNGdQSFBZMHJxT2drWGozU1I3dHfSAeMBQVVfeXFMT3JuQmY0QlEyZUV2Vmg2d2tGdGh0b01vS3FTd0luLXVkNE8wc3FZUGRtY0NFWVlaNzRxcnhBYm5vcWlnS3dnaWFsTVBGN1U3NDVHTWwzMjBtUENhNTVqSzhBOVY0RXpWTFZlOTBFSzY2OGc3Nk9GdnJSaE9fMXRXcGZKenhKUFp2d0VjQmtJVmdISElCRWs1SFJlS3VqeVFZdGY5SElvclFuVlBaaGY5ZVcxZU51SDc1LVo1ZnFvVkI3ZFhSNFYxemhsNWVvNHRRQkliM3RGaGVfdmRyZnhHcjUtSEE?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 16 Dec 2026 13:51:00 GMT"
+        },
+        {
+          "title": "Polymarket’s $1bn fundraise hits snag as investors balk at association with Trump - Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaHQ2RWM3aHVnQkVxMnUyVW1EQXlpSHp0RktCZm1IWjRhbGREWDFrd2JhUEZqT2pKaU10YXJtNU5HZ0VXVEJ3SnRGMjNXOUN5bDlWLXd3dmJIQXQ4VTdldmtkQkY0aTNwTjN2RlhNUHAydGRtRm14R0RXUDh5Z04yREdrN2Y?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Polymarket's $1B financing round delayed as Donald Trump Jr. involvement spooks investors: source - New York Post",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaFNDZ2dZbFRsT1VLWnR4cmcwR0U3bjZCTmlZaVV6UlI0YVVWQkZxRFpiaklIWHNKMU5vVml1Rjc0cUs4ME1EeGlPSnlwbWxWUEhaRkJDMXlUWEJwZU0zcnl2WE5HUHV0VGZNUGVUMTJlTUlyMVRzb1kxSWNhRVJENzY2OVVySmV1OFJ3T1dHYlhOMnpjMl9hUmo3OUlfREVkMTlURDNodm9kNGMyX0tuZkw3WkZSYl9reGZYNlNFNXY3azFvLVVaSEhlQnZtNHcwMnhZQ05B?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Donald Trump Jr. exits advisory role at Kalshi prediction market - CNBC",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ1dVYVJhNWxwdVZEcFRYeXpUQlozdGljVUJIbjhnYnJ1cUJwLW9DQk9mS2Y4ZTJYN0hXS2FVY09TUkhFMzRFd29famhxRUFTSml0bEtSNkx4WUx6b0F4SXhVRXBLX003eGJoT2NZanA0ZFlUOW9zX0stSlAxd292Q2hydW9pZ9IBiwFBVV95cUxQZC04Y1VBTVhWRkk0RE1kZWR1V3JqX09Ec2x6MjRvbDdxRlhOa0xBdTYtVmExczM0WXlVMGJYbkFFOWZEQkZHcjdoRjc2WXRKUXdqZERpdXBMTkt5UUgzMGdVTUppSGpUb05RdVRodk5hZ19SV0gwby1haVNjNVFxYVdZMmtKRFJqNkYw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Trump Faces Republican Revolt: What Polymarket Odds Show - Action Network",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZE9ub1FvcU9ENzdlUGdwdkVOV1Zxc2hQWWJUVzNNZ2ZEZkFLeHNKVmpoSUNJN1A3ZHhXTEU1NUlUY1o0cUlyWFRFNFBvOXYtMmJDbEJtVUdwSk1WTmhDU2Z0NUgwa3JIeXZHUGlfc1BDN1dwMjBQR3lLczRSM1N3MVlzWUxVZEt0OUNUM0dfWEl3NS1XTWc2cF9pdEdUTDNGcEJ3X2FpeDFHY2xSVjJlSnZmdDNFYjFKUnhtTlNUdmJYZw?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Fri, 18 Dec 2026 23:25:00 GMT"
+        },
+        {
+          "title": "Kalshi parts ways with Trump Jr. after his firm deepens its Polymarket bet - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbW9Td2xIS2VjcXlsWHQ5b0RseXJFS0dhVDFqTm42eGExVmZqbk1mZTVtOVBocHhIaFRxbGZJdkRQTHJlZkl4eEJocXlhY2ZDMU03RXBodkc4aE1YYi1nSkRQb3M5T1AxY01Jc1dqeU9aeE5fdWJ0UXdfWF8wc2NtWVN6RWo4VWNaZy1OWGFNVVBqYUMxd1cwalVJcUxFd0o4d3k1TGVJaFl3NmtKZGdPODVZMHhZMjBhckVCWUFxYzUzNjg?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Prediction Markets Need Trump. Their Election Odds Risk His Fury - Sportico.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOT0hZbXBGVW9RQUgxQkJKR2w5cDVFZFJDUUpkUkM5QVkyTFRtMjlnU3FKaUU3TG8tMDNnQ2swejZfbkZNQVZsb2s0ZFZhaDJOVXlRWXF5LTNWalJMc1NMUXZZTHhPTHZybk5tRDJNRnl0bHlJWVB1c1M1WXZMT2FESmdFUjJxLXgzRVdDS2JwVUZmc3Q1R0FJR0dZcThmcDJNV3ltSWlZVXJXcTJ5VllISQ?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 02 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Donald Trump Jr. Leaves Kalshi Advisory Role Over Conflict With Polymarket - Forbes",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOTFMVTNwVHFqVEtwZUQxWFo4NF9Jcm1hSlk2RTM0SF9veVlqVzZSTWNiRnphazBGWHo4YzdRbjB4ME1GUmswTGhNdURacE8zTHIyTE5YVGFWY1V5R0hEZVRwVU9QUDMzNUcyNk1XSEdUUF9WN0JnTTdBWnVkWGNYM0Y4MnhYZWotTHc0Ykw1eERncXBwYmFYeXNveGx2QlNXeUZfb0VmaHh3d0Fyam9FVlNWWlFlOEM1VTl3WUQ4TTN5bjRQbXc?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Kalshi ends Trump Jr.’s advisory role after Polymarket clash - MS NOW",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTnh6SVJ5YjNzVU5icTNhTWZsemo2bEh5UkV3dHl3VGUtRjlKMUhjczdtYjV2NnBCUkRxZ09ISmQ4d0YyclFMeF9zU2p6VUlMejhiWjlhXzR1ZjZ6cl9VMXFIeGRRWkJINlBWVnlVNjR6aGdXdUt6dlpreEJRVFlxWmI0S3EtT1Mtd3hn?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "‘Nobody's untouchable anymore’: Prediction markets feel heat from Trump administration - Politico",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ3RxbjMxSUtaRTRqS1NHUUdxYjFYcENxaFNVbmZuOVVmNHZ4d0NBNlhkVURUNkdoMVJBYjM0dVFvajZvSk9pQ0p2WWtoaFRwaWxaMTlJQU1qd190VXN6ZDhQcWRpOWFUcHJLSXQ2WmhidnNqOGYzTjVuTThjUVNpeEFIQmMwX1RK?oc=5",
+          "source": "GoogleNews",
+          "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT"
+        }
+      ]
     },
     {
       "keyword": "VIZO prediction market",
